@@ -1,0 +1,5 @@
+## UNIVERSIDAD TÉCNICA PARTICULAR DE LOJA
+INTRODUCCIÓN A LA PROGRAMACIÓN
+JUAN PABLO LANDI LARGO
+###Configuración de uso de GIT Y GITHUB
+* Primero procedemos a descargar el GIT BASH
